@@ -1,0 +1,22 @@
+server:
+  port: "8080"
+
+database:
+  host: "postgres"
+  port: "5432"
+  user: "postgres"
+  password: "password"
+  name: "esapp"
+
+elasticsearch:
+  urls:
+    - "http://elasticsearch:9200"
+  username: ""
+  password: ""
+
+redis:
+  addr: "redis:6379"
+  password: ""
+  db: 0
+
+log_level: "info"
